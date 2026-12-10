@@ -10,7 +10,7 @@ Quantifies derived bioprocess hydrodynamic parameters from 3D CFD velocity field
   6. Kolmogorov Microscale length eta_K [um] (Shear stress exposure on cells)
 """
 
-from typing import Dict, Optional, Tuple, Union
+from typing import Dict, List, Optional, Tuple, Union
 import numpy as np
 import torch
 

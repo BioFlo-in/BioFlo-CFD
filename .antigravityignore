@@ -1,0 +1,42 @@
+# Python / virtualenvs / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Heavy CFD data, model weights, and Kaggle outputs
+outputs/
+data/
+models/
+checkpoints/
+openfoam_cases/
+
+# Large generated reports and media
+reports/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.pdf
+*.html
+*.csv
+*.parquet
+*.pt
+*.pth
+*.onnx
+*.tar.gz
+*.tgz
+*.zip
+*.log
+
+# Node / JS (if present)
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+build/

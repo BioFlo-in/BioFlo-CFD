@@ -1,0 +1,31 @@
+{
+  "consolidated_sweeps_pt": "/home/ajit/Documents/git/NLSS/data/bioflo_consolidated_sweeps.pt",
+  "size_mb": 359.49,
+  "summary": {
+    "n_domains": 2,
+    "total_cases": 17,
+    "total_snapshots": 494,
+    "validation_passed": true
+  },
+  "cstr_cases": [
+    "baseline_300rpm_0_1s",
+    "baseline_300rpm_1_5s",
+    "case_1_120rpm",
+    "case_2_450rpm",
+    "case_3_600rpm",
+    "case_4_viscous10x",
+    "dense_200rpm",
+    "dense_250rpm",
+    "dense_350rpm",
+    "dense_400rpm",
+    "dense_500rpm",
+    "dense_550rpm"
+  ],
+  "bird_cases": [
+    "bird_150rpm",
+    "bird_250rpm",
+    "bird_350rpm",
+    "bird_450rpm",
+    "bird_550rpm"
+  ]
+}

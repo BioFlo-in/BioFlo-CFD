@@ -1,0 +1,902 @@
+{
+  "consolidated_file": "/home/ajit/Documents/git/NLSS/data/bioflo_consolidated_sweeps.pt",
+  "consolidated_size_mb": 359.49,
+  "summary": {
+    "n_domains": 2,
+    "total_cases": 17,
+    "total_snapshots": 494,
+    "validation_passed": true
+  },
+  "sweeps": {
+    "cstr_single_phase": {
+      "file": "/home/ajit/Documents/git/NLSS/data/cstr_dense_multiphase_dataset.pt",
+      "size_mb": 258.92,
+      "domain": "cstr_single_phase",
+      "grid_dim": 32,
+      "n_active_voxels": 22016,
+      "n_cases": 12,
+      "total_snapshots": 414,
+      "channel_names": [
+        "u",
+        "v",
+        "w",
+        "p",
+        "alpha_water"
+      ],
+      "all_passed": true,
+      "cases": [
+        {
+          "case_id": "baseline_300rpm_0_1s",
+          "rpm": 300,
+          "n_snapshots": 41,
+          "t_start": 0.0,
+          "t_end": 1.0,
+          "shape": [
+            41,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=8.923 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "baseline_300rpm_1_5s",
+          "rpm": 300,
+          "n_snapshots": 80,
+          "t_start": 1.05,
+          "t_end": 5.0,
+          "shape": [
+            80,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=8.992 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "case_1_120rpm",
+          "rpm": 120,
+          "n_snapshots": 24,
+          "t_start": 3.9,
+          "t_end": 5.05,
+          "shape": [
+            24,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=7.542 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "case_2_450rpm",
+          "rpm": 450,
+          "n_snapshots": 18,
+          "t_start": 3.9,
+          "t_end": 4.75,
+          "shape": [
+            18,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=13.269 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "case_3_600rpm",
+          "rpm": 600,
+          "n_snapshots": 11,
+          "t_start": 3.9,
+          "t_end": 4.4,
+          "shape": [
+            11,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=17.723 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "case_4_viscous10x",
+          "rpm": 300,
+          "n_snapshots": 36,
+          "t_start": 3.9,
+          "t_end": 5.65,
+          "shape": [
+            36,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=8.708 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "dense_200rpm",
+          "rpm": 200,
+          "n_snapshots": 24,
+          "t_start": 3.9,
+          "t_end": 4.13,
+          "shape": [
+            24,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=7.542 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "dense_250rpm",
+          "rpm": 250,
+          "n_snapshots": 25,
+          "t_start": 3.9,
+          "t_end": 4.14,
+          "shape": [
+            25,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=7.565 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "dense_350rpm",
+          "rpm": 350,
+          "n_snapshots": 26,
+          "t_start": 3.9,
+          "t_end": 4.15,
+          "shape": [
+            26,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=10.320 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "dense_400rpm",
+          "rpm": 400,
+          "n_snapshots": 29,
+          "t_start": 3.9,
+          "t_end": 4.18,
+          "shape": [
+            29,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=12.015 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "dense_500rpm",
+          "rpm": 500,
+          "n_snapshots": 50,
+          "t_start": 3.9,
+          "t_end": 4.39,
+          "shape": [
+            50,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=15.159 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "dense_550rpm",
+          "rpm": 550,
+          "n_snapshots": 50,
+          "t_start": 3.9,
+          "t_end": 4.39,
+          "shape": [
+            50,
+            5,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U|_max=16.557 m/s"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    "bird_multiphase": {
+      "file": "/home/ajit/Documents/git/NLSS/data/bird_multiphase_sweep_dataset.pt",
+      "size_mb": 100.7,
+      "domain": "bird_multiphase",
+      "grid_dim": 32,
+      "n_active_voxels": 29528,
+      "n_cases": 5,
+      "total_snapshots": 80,
+      "channel_names": [
+        "u_liq_x",
+        "u_liq_y",
+        "u_liq_z",
+        "u_gas_x",
+        "u_gas_y",
+        "u_gas_z",
+        "alpha_gas",
+        "p_rgh",
+        "d_gas",
+        "co2_liquid"
+      ],
+      "all_passed": true,
+      "cases": [
+        {
+          "case_id": "bird_150rpm",
+          "rpm": 150,
+          "n_snapshots": 30,
+          "t_start": 0.005,
+          "t_end": 0.145546,
+          "shape": [
+            30,
+            10,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U.liq|_max=1951.011 m/s, |U.gas|_max=1199.965 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "bird_250rpm",
+          "rpm": 250,
+          "n_snapshots": 13,
+          "t_start": 0.005,
+          "t_end": 0.0613491,
+          "shape": [
+            13,
+            10,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U.liq|_max=2459.630 m/s, |U.gas|_max=1135.625 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "bird_350rpm",
+          "rpm": 350,
+          "n_snapshots": 12,
+          "t_start": 0.005,
+          "t_end": 0.0571974,
+          "shape": [
+            12,
+            10,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U.liq|_max=2998.206 m/s, |U.gas|_max=1059.553 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "bird_450rpm",
+          "rpm": 450,
+          "n_snapshots": 16,
+          "t_start": 0.005,
+          "t_end": 0.0776688,
+          "shape": [
+            16,
+            10,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U.liq|_max=3083.671 m/s, |U.gas|_max=1215.065 m/s"
+          ],
+          "passed": true
+        },
+        {
+          "case_id": "bird_550rpm",
+          "rpm": 550,
+          "n_snapshots": 9,
+          "t_start": 0.005,
+          "t_end": 0.0434826,
+          "shape": [
+            9,
+            10,
+            32,
+            32,
+            32
+          ],
+          "finite": true,
+          "monotonic_time": true,
+          "physics_ok": true,
+          "physics_notes": [
+            "|U.liq|_max=3369.365 m/s, |U.gas|_max=1259.592 m/s"
+          ],
+          "passed": true
+        }
+      ]
+    }
+  },
+  "supporting_datasets": {
+    "cfd_3d_dataset.pt": {
+      "file": "/home/ajit/Documents/git/NLSS/data/cfd_3d_dataset.pt",
+      "size_mb": 125.0,
+      "keys": [
+        "x_train",
+        "y_train",
+        "x_val",
+        "y_val",
+        "grid_dim",
+        "channels",
+        "num_samples",
+        "mean_3d",
+        "std_3d"
+      ],
+      "all_tensors_finite": true,
+      "tensor_checks": {
+        "x_train": {
+          "shape": [
+            106,
+            4,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -6.745668411254883,
+          "max": 25.0
+        },
+        "y_train": {
+          "shape": [
+            106,
+            4,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -6.745668411254883,
+          "max": 25.0
+        },
+        "x_val": {
+          "shape": [
+            19,
+            4,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -2.998074769973755,
+          "max": 6.875705718994141
+        },
+        "y_val": {
+          "shape": [
+            19,
+            4,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -2.998074769973755,
+          "max": 6.938471794128418
+        },
+        "mean_3d": {
+          "shape": [
+            1,
+            4,
+            1,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0008821071241982281,
+          "max": 0.41102364659309387
+        },
+        "std_3d": {
+          "shape": [
+            1,
+            4,
+            1,
+            1,
+            1
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.2843680679798126,
+          "max": 1.655962586402893
+        }
+      },
+      "passed": true
+    },
+    "commercial_20000l_bioreactor_simulation.pt": {
+      "file": "/home/ajit/Documents/git/NLSS/data/commercial_20000l_bioreactor_simulation.pt",
+      "size_mb": 18.5,
+      "keys": [
+        "vessel_name",
+        "volume_m3",
+        "volume_liters",
+        "diameter_m",
+        "height_m",
+        "aspect_ratio",
+        "rpm",
+        "reynolds",
+        "power_kw",
+        "specific_power_kw_m3",
+        "grid_shape",
+        "ux",
+        "uy",
+        "uz",
+        "p",
+        "alpha",
+        "u_mag",
+        "shear_rate",
+        "kolmogorov_eta_um",
+        "sdf",
+        "fluid_mask",
+        "bounds"
+      ],
+      "all_tensors_finite": true,
+      "tensor_checks": {
+        "ux": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -4.333914756774902,
+          "max": 4.333914756774902
+        },
+        "uy": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -4.333914756774902,
+          "max": 4.333914756774902
+        },
+        "uz": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -2.0570571422576904,
+          "max": 1.5231459140777588
+        },
+        "p": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 49762.9921875
+        },
+        "alpha": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "u_mag": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 4.333986282348633
+        },
+        "shear_rate": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 64.1124267578125
+        },
+        "kolmogorov_eta_um": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 3481.770263671875
+        },
+        "sdf": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -1.1740814447402954,
+          "max": 0.7136123776435852
+        },
+        "fluid_mask": {
+          "shape": [
+            64,
+            64,
+            128
+          ],
+          "dtype": "torch.bool",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "passed": true
+    },
+    "cstr_3d_dataset_64.pt": {
+      "file": "/home/ajit/Documents/git/NLSS/data/cstr_3d_dataset_64.pt",
+      "size_mb": 405.25,
+      "keys": [
+        "states",
+        "input_pairs",
+        "target_pairs",
+        "times",
+        "channels",
+        "grid_dim",
+        "grid_bounds",
+        "fluid_mask"
+      ],
+      "all_tensors_finite": true,
+      "tensor_checks": {
+        "states": {
+          "shape": [
+            81,
+            5,
+            64,
+            64,
+            64
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -4.595149993896484,
+          "max": 146657.0
+        },
+        "input_pairs": {
+          "shape": [
+            80,
+            5,
+            64,
+            64,
+            64
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -4.595149993896484,
+          "max": 146657.0
+        },
+        "target_pairs": {
+          "shape": [
+            80,
+            5,
+            64,
+            64,
+            64
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -4.595149993896484,
+          "max": 146657.0
+        },
+        "fluid_mask": {
+          "shape": [
+            64,
+            64,
+            64
+          ],
+          "dtype": "torch.bool",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "passed": true
+    },
+    "cstr_3d_real_openfoam_dataset.pt": {
+      "file": "/home/ajit/Documents/git/NLSS/data/cstr_3d_real_openfoam_dataset.pt",
+      "size_mb": 50.63,
+      "keys": [
+        "states",
+        "times",
+        "channels",
+        "input_pairs",
+        "target_pairs",
+        "grid_dim",
+        "grid_bounds",
+        "grid_coords"
+      ],
+      "all_tensors_finite": true,
+      "tensor_checks": {
+        "states": {
+          "shape": [
+            81,
+            5,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -3.0409300327301025,
+          "max": 146657.0
+        },
+        "input_pairs": {
+          "shape": [
+            80,
+            5,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -3.0409300327301025,
+          "max": 146657.0
+        },
+        "target_pairs": {
+          "shape": [
+            80,
+            5,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -3.0348100662231445,
+          "max": 146657.0
+        }
+      },
+      "passed": true
+    },
+    "cstr_massive_multiphase_dataset.pt": {
+      "file": "/home/ajit/Documents/git/NLSS/data/cstr_massive_multiphase_dataset.pt",
+      "size_mb": 131.41,
+      "keys": [
+        "dataset_name",
+        "cases",
+        "grid_dim",
+        "grid_bounds",
+        "channels",
+        "total_snapshots",
+        "fluid_mask",
+        "sdf"
+      ],
+      "all_tensors_finite": true,
+      "tensor_checks": {
+        "fluid_mask": {
+          "shape": [
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.bool",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "sdf": {
+          "shape": [
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -0.23905502259731293,
+          "max": 0.1320224553346634
+        }
+      },
+      "passed": true
+    },
+    "multi_domain_3d_cfd_dataset.pt": {
+      "file": "/home/ajit/Documents/git/NLSS/data/multi_domain_3d_cfd_dataset.pt",
+      "size_mb": 260.0,
+      "keys": [
+        "dataset_name",
+        "tensor",
+        "num_samples",
+        "grid_dim",
+        "channels",
+        "domains",
+        "cases_included",
+        "description"
+      ],
+      "all_tensors_finite": true,
+      "tensor_checks": {
+        "tensor": {
+          "shape": [
+            260,
+            8,
+            32,
+            32,
+            32
+          ],
+          "dtype": "torch.float32",
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "min": -17.422100067138672,
+          "max": 171348.0
+        }
+      },
+      "passed": true
+    }
+  },
+  "elapsed_s": 6.01
+}

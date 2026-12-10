@@ -1,0 +1,223 @@
+{
+  "title": "BioFlo-CFD: Scientific Verification & Performance Audit Report",
+  "condition_label": "Tier C Unseen Operating Condition: 450 RPM (9-RPM Dense Sweep Training)",
+  "timestamp": "2026-11-28 02:25:12 UTC",
+  "model_metadata": {
+    "model_name": "BioFlo-NeuralPODOperator3D",
+    "is_calibrated": true,
+    "n_modes": 32,
+    "param_dim": 2,
+    "hidden_dim": 192,
+    "num_layers": 4,
+    "total_trainable_parameters": 119456,
+    "device": "cuda:0",
+    "spatial_dof": 66048,
+    "has_param_bounds": true
+  },
+  "parameter_domain": {
+    "is_in_domain": true,
+    "domain_status": "interpolation",
+    "confidence": "high",
+    "confidence_score": 0.7316156289466419,
+    "nearest_training_distance_norm": 0.10416666666666663,
+    "nearest_training_param": [
+      0.0,
+      400.0
+    ],
+    "parameter_bounds_min": [
+      0.0,
+      120.0
+    ],
+    "parameter_bounds_max": [
+      0.5,
+      600.0
+    ]
+  },
+  "three_tier_hierarchy": {
+    "tier_a_pod_reconstruction": {
+      "rel_l2_error": 0.10247856849333037,
+      "reconstruction_accuracy_pct": 89.75214315066697,
+      "r2_score": 0.98944624150237,
+      "description": "Optimal orthogonal projection limit (information truncation loss)"
+    },
+    "tier_b_neural_prediction": {
+      "rel_l2_error": 0.1873325780206756,
+      "prediction_accuracy_pct": 81.26674219793244,
+      "r2_score": 0.9647433521487039,
+      "modal_amplitude_rel_l2": 0.36757933713292174,
+      "evaluation_scope": "in_domain_heldout_timesteps",
+      "description": "Neural mode decoupling accuracy on held-out temporal snapshots"
+    },
+    "tier_c_cfd_generalization": {
+      "rel_l2_error": 0.2546104203218659,
+      "generalization_accuracy_pct": 74.5389579678134,
+      "r2_score": 0.9348531533204033,
+      "modal_amplitude_rel_l2": 0.5288063610010927,
+      "description": "True out-of-sample CFD generalization on unseen operating condition"
+    }
+  },
+  "global_velocity_metrics": {
+    "global_rel_l2": 0.2546104203218659,
+    "global_rel_l1": 0.2561700541837745,
+    "global_rel_linf": 0.32469542975449994,
+    "global_r2": 0.9348531533204033,
+    "rmse": 0.27803855139964345,
+    "mae": 0.17115424770607,
+    "components": {
+      "ux": {
+        "rel_l2": 0.2650473507156509,
+        "rel_l1": 0.27985049861479977,
+        "rel_linf": 0.31121203121344776,
+        "rmse": 0.2525208144794474,
+        "mae": 0.1527171250625839,
+        "r2": 0.9297453666486236
+      },
+      "uy": {
+        "rel_l2": 0.2558605704302987,
+        "rel_l1": 0.260533334897422,
+        "rel_linf": 0.3462537014663123,
+        "rmse": 0.2663556878579209,
+        "mae": 0.16431849567527296,
+        "r2": 0.9345343540956637
+      },
+      "uz": {
+        "rel_l2": 0.2475610130519069,
+        "rel_l1": 0.23723877833065388,
+        "rel_linf": 0.4815253461549522,
+        "rmse": 0.31177587141022767,
+        "mae": 0.19642712238035312,
+        "r2": 0.9366708530143714
+      },
+      "magnitude": {
+        "rel_l2": 0.17813602532911346,
+        "rel_l1": 0.1558293432375235,
+        "rel_linf": 0.2710659899990749,
+        "rmse": 0.33693119983162484,
+        "mae": 0.21262864886534533,
+        "r2": 0.9338308361110887
+      }
+    },
+    "angular_alignment": {
+      "mean_cos_theta": 0.9133083114669311,
+      "mean_angle_deg": 16.373751282896837,
+      "max_angle_deg": 179.79902971630014,
+      "p95_angle_deg": 54.248107398283494
+    }
+  },
+  "regional_roi_metrics": {
+    "impeller_discharge": {
+      "rel_l2_error": 0.3162298627119128,
+      "rel_l1_error": 0.2839884661218673,
+      "rel_linf_error": 0.48411865622252476,
+      "rmse": 0.23119836301362484,
+      "mean_angle_deg": 15.939127883621042
+    },
+    "wall_baffles": {
+      "rel_l2_error": 0.2577314719636892,
+      "rel_l1_error": 0.2742725451685239,
+      "rel_linf_error": 0.31431124747430766,
+      "rmse": 0.3259228901730109,
+      "mean_angle_deg": 16.748027653127213
+    },
+    "dished_bottom": {
+      "rel_l2_error": 0.28139426349587454,
+      "rel_l1_error": 0.29780645826375785,
+      "rel_linf_error": 0.4006695595660355,
+      "rmse": 0.2914174498247162,
+      "mean_angle_deg": 16.442199615892346
+    },
+    "free_surface": {
+      "rel_l2_error": 0.3558279821251768,
+      "rel_l1_error": 0.3250244394769435,
+      "rel_linf_error": 0.34533688332311,
+      "rmse": 0.28944103452508396,
+      "mean_angle_deg": 17.192967538100252
+    },
+    "bulk_recirculation": {
+      "rel_l2_error": 0.28648579022859855,
+      "rel_l1_error": 0.2912369882392391,
+      "rel_linf_error": 0.2639277575482808,
+      "rmse": 0.24085840868137165,
+      "mean_angle_deg": 15.742945256844932
+    }
+  },
+  "physics_residuals": {
+    "mean_abs_divergence": 18.880491583623233,
+    "max_abs_divergence": 538.9744485120617,
+    "vorticity_rel_l2_error": 0.39029904501548884,
+    "vorticity_rmse": 13.030055594301713
+  },
+  "bioprocess_engineering_metrics": {
+    "specific_power_predicted_w_m3": 5.586373336663072,
+    "specific_power_true_cfd_w_m3": 7.0628900306649625,
+    "specific_power_relative_error": 0.25657967428968126,
+    "kla_predicted_h_inv": 20.014706518096762,
+    "kla_true_cfd_h_inv": 22.042302993387697,
+    "kla_relative_error": 0.11833093688923511,
+    "mean_shear_rate_predicted_s_inv": 49.58392637657191,
+    "mean_shear_rate_true_cfd_s_inv": 55.36810151796244,
+    "mean_shear_rate_relative_error": 0.14864233642056648,
+    "max_shear_rate_predicted_s_inv": 756.5921368841405,
+    "max_shear_rate_true_cfd_s_inv": 846.4095602893965,
+    "max_shear_rate_relative_error": 0.10271907429153869,
+    "kolmogorov_predicted_um": 118.2318242203773,
+    "kolmogorov_true_cfd_um": 113.92219149675452,
+    "kolmogorov_relative_error": 0.06880246532366263,
+    "mixing_time_95_s": 5.706360997696827,
+    "circulation_time_s": 10.019710254214932,
+    "pumping_rate_m3_s": 0.025730415000000006
+  },
+  "inference_performance": {
+    "device": "cuda:0",
+    "single_snapshot_latency_ms": 0.49083222227636725,
+    "single_snapshot_p95_ms": 0.5904812103835866,
+    "cfd_speedup_factor": 33616.374837536976,
+    "batches": {
+      "batch_1": {
+        "batch_size": 1,
+        "mean_latency_ms": 0.49083222227636725,
+        "latency_per_snapshot_ms": 0.49083222227636725,
+        "median_latency_ms": 0.4689780034823343,
+        "p95_latency_ms": 0.5904812103835866,
+        "p99_latency_ms": 0.6565314848558044,
+        "min_latency_ms": 0.4099060024600476,
+        "max_latency_ms": 0.6972000119276345,
+        "throughput_snapshots_per_sec": 2037.3560549106362,
+        "openfoam_baseline_sec": 16.5,
+        "cfd_speedup_factor": 33616.374837536976,
+        "gpu_allocated_mb": 27.20458984375,
+        "gpu_reserved_mb": 66.0
+      },
+      "batch_4": {
+        "batch_size": 4,
+        "mean_latency_ms": 0.4897217795951292,
+        "latency_per_snapshot_ms": 0.1224304448987823,
+        "median_latency_ms": 0.46182899677660316,
+        "p95_latency_ms": 0.6406977016013115,
+        "p99_latency_ms": 0.6793897674651815,
+        "min_latency_ms": 0.413893983932212,
+        "max_latency_ms": 0.6965280044823885,
+        "throughput_snapshots_per_sec": 8167.903014864779,
+        "openfoam_baseline_sec": 16.5,
+        "cfd_speedup_factor": 134770.3986444773,
+        "gpu_allocated_mb": 28.74951171875,
+        "gpu_reserved_mb": 66.0
+      },
+      "batch_16": {
+        "batch_size": 16,
+        "mean_latency_ms": 0.5995102180168033,
+        "latency_per_snapshot_ms": 0.037469388626050204,
+        "median_latency_ms": 0.5682554910890758,
+        "p95_latency_ms": 0.7635097514139488,
+        "p99_latency_ms": 0.7723428378812969,
+        "min_latency_ms": 0.549529999261722,
+        "max_latency_ms": 0.7760589942336082,
+        "throughput_snapshots_per_sec": 26688.452538688085,
+        "openfoam_baseline_sec": 16.5,
+        "cfd_speedup_factor": 440359.455135841,
+        "gpu_allocated_mb": 30.98388671875,
+        "gpu_reserved_mb": 66.0
+      }
+    }
+  }
+}

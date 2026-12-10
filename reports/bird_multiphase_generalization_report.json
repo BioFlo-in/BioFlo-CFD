@@ -1,0 +1,83 @@
+{
+  "dataset": "/home/ajit/Documents/git/NLSS/data/bird_multiphase_sweep_dataset.pt",
+  "train_rpms": [
+    150,
+    250,
+    450,
+    550
+  ],
+  "held_out_zero_shot_rpm": 350,
+  "n_active_voxels": 29528,
+  "n_channels": 10,
+  "channel_names": [
+    "u_liq_x",
+    "u_liq_y",
+    "u_liq_z",
+    "u_gas_x",
+    "u_gas_y",
+    "u_gas_z",
+    "alpha_gas",
+    "p_rgh",
+    "d_gas",
+    "co2_liquid"
+  ],
+  "n_modes": 32,
+  "pod_energy_captured_pct": 99.61,
+  "train_time_s": 4.75,
+  "inference_ms_per_snapshot": 0.406,
+  "tier_a_accuracy_pct": 97.45,
+  "tier_b_accuracy_pct": 94.14,
+  "tier_c_accuracy_pct": 94.07,
+  "tier_b_per_field": {
+    "U.liquid": {
+      "rel_l2_pct": 74.93,
+      "accuracy_pct": 25.07
+    },
+    "U.gas": {
+      "rel_l2_pct": 45.76,
+      "accuracy_pct": 54.24
+    },
+    "alpha.gas": {
+      "rel_l2_pct": 0.68,
+      "accuracy_pct": 99.32
+    },
+    "p_rgh": {
+      "rel_l2_pct": 11.77,
+      "accuracy_pct": 88.23
+    },
+    "d.gas": {
+      "rel_l2_pct": 35.69,
+      "accuracy_pct": 64.31
+    },
+    "CO2.liquid": {
+      "rel_l2_pct": 0.0,
+      "accuracy_pct": 100.0
+    }
+  },
+  "tier_c_per_field": {
+    "U.liquid": {
+      "rel_l2_pct": 69.97,
+      "accuracy_pct": 30.03
+    },
+    "U.gas": {
+      "rel_l2_pct": 61.74,
+      "accuracy_pct": 38.26
+    },
+    "alpha.gas": {
+      "rel_l2_pct": 0.91,
+      "accuracy_pct": 99.09
+    },
+    "p_rgh": {
+      "rel_l2_pct": 19.35,
+      "accuracy_pct": 80.65
+    },
+    "d.gas": {
+      "rel_l2_pct": 40.85,
+      "accuracy_pct": 59.15
+    },
+    "CO2.liquid": {
+      "rel_l2_pct": 0.0,
+      "accuracy_pct": 100.0
+    }
+  }
+}
